@@ -6,7 +6,7 @@ window.PORTFOLIO = {
   "intro": "I'm an Applied Analytics graduate student at USC with a background in Economics and Business from UW.",
   "homeParagraph": "",
   "aboutParagraph": "My name is Siyi Li, but I go by Kiki. I'm pursuing an M.S. in Applied Analytics at USC Viterbi after earning a B.A. in Economics with a minor in Business from the University of Washington. I love spending time with my Chihuahua, Laifu, and my Abyssinian cat, Louis. I also enjoy trying different sports, traveling, gaming, creating content, and exploring new restaurants.",
-  "photo": "assets/kiki.jpg",
+  "photo": "kiki.jpg",
   "interests": [
     "Data Analyst",
     "Data Scientist",
